@@ -17,6 +17,13 @@ description: Use whenever working with Azure AI Foundry (projects, workspaces, m
   Good for anything with more than one LLM call or that needs repeatable evaluation.
 - **Evaluations**: built-in metrics (groundedness, relevance, coherence, fluency, similarity)
   plus custom evaluators. Always wire up at least groundedness + relevance for any RAG lab.
+- **Safety and Governance**: the guardrail + control layer around every deployment —
+  **Azure AI Content Safety** filters (hate/violence/sexual/self-harm, jailbreak &
+  prompt-injection detection, protected-material checks) applied per-deployment; **Responsible
+  AI** evaluators (groundedness, protected material, indirect-attack) for pre-deployment
+  risk checks; and platform governance via **Microsoft Entra RBAC**, managed identities,
+  Key Vault-backed connections, private networking, and Azure Monitor/audit logging. Treat
+  it as a first-class design concern, not an afterthought.
 
 ## Azure OpenAI SDK patterns (Python)
 
@@ -55,7 +62,7 @@ like `gpt-4o` — this trips people up coming from plain OpenAI SDK usage.
 
 ## Deliverable checklist for Week 1
 
-- [ ] Chatbot using Azure OpenAI (multi-turn, keeps history, uses env vars for secrets)
+- [ ] NL - SQL Bot using Azure OpenAI Structured Output
 - [ ] Prompt Evaluation Exercise (at least 2 prompt variants scored on the same eval set)
 
 ## Resources

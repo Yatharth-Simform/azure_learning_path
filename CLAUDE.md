@@ -19,6 +19,11 @@ for current status.
   2. Add a short write-up in `notes/` using the 5-part format (Core Concept, Key Details,
      How It Works, Important Nuances, Exam/Interview-Likely Points)
   3. Check the item off in `progress/tracker.md`
+- **Every note `.md` I ask you to generate must include a `## Deliverables` section**: a
+  concrete, runnable hands-on exercise on that service, designed so that completing it
+  teaches all the major core concepts covered in the note. Give it as ordered steps with a
+  clear end goal / success criteria, name the SDK/portal/CLI path, and keep secrets in
+  `.env`. Put it near the end of the doc (before Exam/Interview points or Sources).
 - When a task clearly matches one of the domains below, consult that skill under
   `.claude/skills/` for conventions and gotchas before writing code:
   - Azure AI Foundry / Azure OpenAI → `azure-ai-foundry`
